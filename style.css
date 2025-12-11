@@ -1,0 +1,31 @@
+h1{
+ color: pink;
+ text-align: center;
+ font-family: 'Arial',sans-serif;
+}
+
+  section{
+    margin:10px;
+    padding: 20px;
+  }  
+
+  nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+
+  nav ul li a{
+     text-decoration: none;
+     color: red;
+     font-weight: bold;
+  }
+
+  .product{
+    border: 1px solid #f0c0c0;
+    padding: 15px;
+    margin: 10px 0;
+    background-color:gray;
+     border-radius: 10px;
+
+  }
